@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="ClickableTransparentOverlay">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\ClickableTransparentOverlay.dll</HintPath>
+    </Reference>
+    <Reference Include="Coroutine">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\Coroutine.dll</HintPath>
+    </Reference>
+    <Reference Include="GameHelper">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\GameHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="GameOffsets">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\GameOffsets.dll</HintPath>
+    </Reference>
+    <Reference Include="ImGui.NET">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\ImGui.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ProcessMemoryUtilities">
+      <HintPath>D:\POE2Stuff\GameHelper Code\GameHelper\bin\Debug\net8.0\win-x64\ProcessMemoryUtilities.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
